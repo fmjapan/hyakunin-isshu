@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hyakunin-full-v2-scenes';
+const CACHE_NAME = 'hyakunin-full-v3-meanings';
 const SHELL = ['./','./index.html','./manifest.webmanifest','./apple-touch-icon.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
